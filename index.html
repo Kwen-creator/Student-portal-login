@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University Student Portal Login</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      color: #000000;
+    }
+    .login-container {
+      border: 1px solid #ccc;
+      padding: 30px;
+      border-radius: 8px;
+      width: 350px;
+      box-shadow: 0px 0px 8px rgba(0,0,0,0.1);
+      background: #fafafa;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    label {
+      font-size: 14px;
+      display: block;
+      margin-bottom: 6px;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      border: 1px solid #bbb;
+      font-size: 15px;
+    }
+    button {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      background-color: #000000;
+      color: #ffffff;
+    }
+    button:hover {
+      opacity: 0.85;
+    }
+    .footer-text{
+      margin-top: 10px;
+      text-align: center;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2>Student Portal Login</h2>
+    <form>
+      <label for="student-id">Student ID</label>
+      <input type="text" id="student-id" placeholder="Enter your student ID" />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password" />
+
+      <button type="submit" onclick="alert('Login Successful (Demo)!')">Login</button>
+    </form>
+    <p class="footer-text">Forgot password? Contact ICT office</p>
+  </div>
+</body>
+</html>
